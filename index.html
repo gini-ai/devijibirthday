@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>16 → 17 • Happy Birthday My Devi Ji 🎂✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-1: #fff6f9;
+      --bg-2: #fde4ee;
+      --bg-3: #f9cee0;
+      --pink: #e84a7f;
+      --pink-dark: #c42f62;
+      --pink-grad: linear-gradient(135deg, #ff6b9d, #e03e75);
+      --text-main: #2c1820;
+      --text-soft: #6d4d5b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: radial-gradient(circle at top, var(--bg-1) 0%, var(--bg-2) 55%, var(--bg-3) 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 18px 14px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .particles {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      bottom: -24px;
+      font-size: 16px;
+      opacity: 0.45;
+      animation: rise linear infinite;
+    }
+
+    @keyframes rise {
+      0% { transform: translateY(0) rotate(0deg) scale(0.85); opacity: 0; }
+      20% { opacity: 0.5; }
+      85% { opacity: 0.5; }
+      100% { transform: translateY(-108vh) rotate(25deg) scale(1.1); opacity: 0; }
+    }
+
+    .app {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 425px;
+      text-align: center;
+    }
+
+    .screen {
+      display: none;
+      animation: fadeSlide 0.5s ease forwards;
+    }
+
+    .screen.active { display: block; }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid #f7c3d6;
+      color: var(--pink);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 12px rgba(232, 74, 127, 0.08);
+    }
+
+    /* Elegant Romantic Typography */
+    .script-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 27px;
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--pink);
+      margin-bottom: 10px;
+    }
+
+    .calligraphy-accent {
+      font-family: 'Dancing Script', cursive;
+      font-weight: 700;
+    }
+
+    .sub-text {
+      font-family: 'Lora', serif;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--text-soft);
+      margin-bottom: 18px;
+    }
+
+    .btn-pill {
+      background: var(--pink-grad);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 13px 28px;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(224, 62, 117, 0.28);
+      transition: transform 0.2s ease;
+    }
+
+    .btn-pill:hover { transform: translateY(-2px); }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--pink);
+      border: 1px solid #f5bfd2;
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* ================= SCREEN 1: 16 -> 17 DOORWAY ================= */
+    .door-card {
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 28px;
+      padding: 26px 20px;
+      box-shadow: 0 18px 40px rgba(224, 62, 117, 0.14);
+    }
+
+    .chapter-tag {
+      font-family: 'Lora', serif;
+      font-size: 14px;
+      color: var(--text-soft);
+      margin-bottom: 16px;
+      transition: all 0.4s ease;
+    }
+
+    .door-frame {
+      width: 175px;
+      height: 255px;
+      margin: 0 auto 18px;
+      border-radius: 90px 90px 12px 12px;
+      background: linear-gradient(180deg, #fff0f5, #ffd6e6);
+      border: 5px solid #fff;
+      box-shadow: 0 14px 30px rgba(224, 62, 117, 0.22), inset 0 0 24px rgba(255, 107, 157, 0.35);
+      position: relative;
+      perspective: 900px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .inside-17 {
+      text-align: center;
+      padding: 12px;
+      opacity: 0;
+      transform: scale(0.85);
+      transition: all 0.6s ease 0.25s;
+    }
+
+    .door-frame.open .inside-17 {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .big-17 {
+      font-family: 'Playfair Display', serif;
+      font-size: 58px;
+      font-weight: 700;
+      color: var(--pink);
+      line-height: 0.95;
+    }
+
+    .door-panel {
+      position: absolute;
+      inset: 0;
+      border-radius: 85px 85px 8px 8px;
+      background: linear-gradient(145deg, #ff7aa8, #d93b71);
+      border: 2px solid #ffc2d8;
+      transform-origin: left center;
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      box-shadow: inset -6px 0 16px rgba(0, 0, 0, 0.12);
+    }
+
+    .door-frame.open .door-panel {
+      transform: rotateY(-112deg);
+    }
+
+    .door-year {
+      font-family: 'Playfair Display', serif;
+      font-size: 50px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .door-sub {
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      opacity: 0.9;
+      margin-top: 6px;
+    }
+
+    .door-knob {
+      position: absolute;
+      right: 16px;
+      top: 54%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #ffe9a3;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+
+    /* ================= SCREEN 2: I LOVE YOU & BIG HEART TREE ================= */
+    .tree-card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 28px;
+      padding: 20px 14px 22px;
+      box-shadow: 0 18px 40px rgba(224, 62, 117, 0.15);
+    }
+
+    .iloveyou-banner {
+      font-family: 'Dancing Script', cursive;
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--pink);
+      opacity: 0;
+      transform: translateY(8px);
+      transition: all 0.7s ease;
+    }
+
+    .iloveyou-banner.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #heartTreeCanvas {
+      width: 100%;
+      max-width: 390px;
+      height: 395px;
+      display: block;
+      margin: 2px auto 10px;
+    }
+
+    /* ================= SCREEN 3: ENVELOPE ================= */
+    .envelope-wrap {
+      margin: 18px auto 24px;
+      width: 255px;
+      height: 168px;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .envelope-wrap:hover { transform: scale(1.04); }
+
+    .env-body {
+      width: 100%;
+      height: 100%;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 16px 36px rgba(224, 62, 117, 0.18);
+      border: 2px solid #ffd1e2;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding-bottom: 18px;
+    }
+
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      border-left: 125px solid transparent;
+      border-right: 125px solid transparent;
+      border-top: 94px solid #ffb8d2;
+      transform-origin: top;
+      transition: transform 0.55s ease;
+      z-index: 3;
+    }
+
+    .envelope-wrap.opened .env-flap { transform: rotateX(180deg); }
+
+    .wax-seal {
+      position: absolute;
+      top: 66px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--pink-grad);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      box-shadow: 0 6px 14px rgba(224, 62, 117, 0.35);
+      z-index: 4;
+      transition: opacity 0.3s ease;
+    }
+
+    .envelope-wrap.opened .wax-seal { opacity: 0; }
+
+    /* ================= SCREEN 4: BLOW CANDLES CAKE ================= */
+    .cake-stage {
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 26px;
+      padding: 26px 18px;
+      box-shadow: 0 16px 36px rgba(224, 62, 117, 0.14);
+      margin-bottom: 18px;
+    }
+
+    .cake-box {
+      position: relative;
+      width: 190px;
+      height: 155px;
+      margin: 16px auto 12px;
+      cursor: pointer;
+    }
+
+    .candles {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .candle {
+      width: 10px;
+      height: 36px;
+      background: repeating-linear-gradient(45deg, #fff, #fff 4px, #ff7aa8 4px, #ff7aa8 8px);
+      border-radius: 4px;
+      position: relative;
+    }
+
+    .flame {
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 12px;
+      height: 16px;
+      background: radial-gradient(circle at bottom, #fff799 10%, #ff9d00 65%, #ff4d00 100%);
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      box-shadow: 0 0 12px #ffae00;
+      animation: flicker 0.35s infinite alternate;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .flame.out { opacity: 0; transform: translateX(-50%) scale(0); }
+
+    @keyframes flicker {
+      from { transform: translateX(-50%) scale(0.92) rotate(-3deg); }
+      to { transform: translateX(-50%) scale(1.08) rotate(3deg); }
+    }
+
+    .cake-top {
+      width: 140px;
+      height: 44px;
+      background: #ffb6d0;
+      border-radius: 14px 14px 4px 4px;
+      margin: -2px auto 0;
+      border-bottom: 6px solid #fff;
+    }
+
+    .cake-bottom {
+      width: 180px;
+      height: 54px;
+      background: #ff85b1;
+      border-radius: 14px 14px 18px 18px;
+      margin: 0 auto;
+      box-shadow: 0 10px 0 #e56b98;
+    }
+
+    .wish-msg {
+      font-family: 'Dancing Script', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      color: var(--pink);
+      min-height: 32px;
+      margin-top: 10px;
+    }
+
+    /* ================= SCREEN 5: 18-PAGE LETTERS + VOICE PILL ================= */
+    .top-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 0 4px;
+    }
+
+    .page-indicator {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--pink);
+    }
+
+    .bgm-toggle {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid #f7c4d6;
+      color: var(--text-soft);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .letter-sheet {
+      background: #fff;
+      border-radius: 22px;
+      padding: 24px 20px 18px;
+      box-shadow: 0 14px 34px rgba(214, 71, 119, 0.13);
+      text-align: left;
+      min-height: 295px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .letter-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--pink);
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+
+    .letter-content {
+      font-family: 'Lora', serif;
+      font-size: 15px;
+      line-height: 1.68;
+      color: #36222a;
+      font-weight: 400;
+    }
+
+    .letter-signature {
+      font-family: 'Dancing Script', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      color: var(--pink);
+      text-align: right;
+      margin-top: 16px;
+    }
+
+    .voice-pill-card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 18px;
+      padding: 10px 14px;
+      box-shadow: 0 8px 20px rgba(214, 71, 119, 0.1);
+      margin-bottom: 14px;
+    }
+
+    .voice-top-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      text-align: left;
+      margin-bottom: 5px;
+      padding-left: 38px;
+    }
+
+    .voice-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .voice-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: var(--pink);
+      color: #fff;
+      font-size: 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .wave-bars {
+      display: flex;
+      align-items: center;
+      gap: 2.5px;
+      height: 22px;
+      flex: 1;
+    }
+
+    .wave-bar {
+      flex: 1;
+      height: 35%;
+      background: #f4a4c0;
+      border-radius: 3px;
+    }
+
+    .wave-bars.active .wave-bar {
+      background: var(--pink);
+      animation: bounceBar 0.65s infinite ease-in-out alternate;
+    }
+
+    @keyframes bounceBar {
+      from { height: 22%; }
+      to { height: 95%; }
+    }
+
+    .voice-timer {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-soft);
+      min-width: 30px;
+      text-align: right;
+    }
+
+    .btn-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin: 12px 0 14px;
+    }
+
+    .dots-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 5px;
+      max-width: 260px;
+      margin: 0 auto;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #eab5c8;
+      transition: all 0.25s ease;
+    }
+
+    .dot.active {
+      background: var(--pink);
+      transform: scale(1.25);
+    }
+
+    /* ================= SCREEN 6: FINALE (2 VIDEOS + 4 PICS ONLY) ================= */
+    .finale-card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 26px;
+      padding: 24px 16px;
+      box-shadow: 0 18px 40px rgba(224, 62, 117, 0.15);
+    }
+
+    .video-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .media-frame {
+      background: #fff8fb;
+      border: 1.5px solid #ffd4e3;
+      border-radius: 18px;
+      padding: 8px;
+    }
+
+    .media-frame video {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+      max-height: 260px;
+      background: #000;
+    }
+
+    .media-cap {
+      font-family: 'Dancing Script', cursive;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--pink);
+      margin-top: 6px;
+    }
+
+    .four-pics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .polaroid-mini {
+      background: #fff;
+      padding: 6px 6px 10px;
+      border-radius: 14px;
+      border: 1px solid #ffd6e5;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+    }
+
+    .polaroid-mini img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .polaroid-mini span {
+      display: block;
+      font-family: 'Dancing Script', cursive;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--pink);
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="particles" id="particles"></div>
+
+  <!-- AUDIO FILES -->
+  <audio id="bgmSong" src="not.mp3" preload="auto"></audio>
+  <audio id="voiceNote" src="voicenote.ogg" preload="auto"></audio>
+
+  <main class="app">
+
+    <!-- STEP 1: 16 YEARS -> OPEN DOOR -> 17TH HAPPY BIRTHDAY -->
+    <section class="screen active" id="screenDoor">
+      <div class="door-card">
+        <span class="badge" id="doorBadge">✨ Stepping Into A New Chapter ✨</span>
+        <h1 class="script-title" id="doorHeading">Goodbye 16... Tap the Door 🚪</h1>
+        <p class="chapter-tag" id="doorSub">16 beautiful years behind you. Tap the door to step into 17, my Devi Ji!</p>
+
+        <div class="door-frame" id="doorFrame" onclick="openBirthdayDoor()">
+          <div class="inside-17">
+            <div class="big-17">17</div>
+            <div class="calligraphy-accent" style="font-size:23px; color:var(--pink); margin-top:4px;">
+              Happy Birthday<br>Devi Ji! 🎂💖
+            </div>
+          </div>
+          <div class="door-panel">
+            <div class="door-year">16</div>
+            <div class="door-sub">Tap to Enter 17</div>
+            <div class="door-knob"></div>
+          </div>
+        </div>
+
+        <div id="doorWishBox" style="display:none; animation: fadeSlide 0.6s ease forwards;">
+          <p class="sub-text" style="margin-bottom: 16px;">
+            🎉 <b>Happy 17th Birthday, my Devanshi!</b> Welcome to 17, my Devi Ji, my Bachaa, my Second Mumma, my Wifey, my Bubu!
+          </p>
+          <button class="btn-pill" onclick="startHeartTree()">See How Much I Love You 🌳💖</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2: "I LOVE YOU" & BIG GROWING TREE OF PINK HEARTS -->
+    <section class="screen" id="screenTree">
+      <div class="tree-card">
+        <span class="badge">💖 Growing Bigger Every Single Day</span>
+        <div class="iloveyou-banner" id="ilyBanner">I Love You, My Devi Ji ❤️</div>
+        <canvas id="heartTreeCanvas" width="390" height="395"></canvas>
+        <p class="sub-text" id="treeSub" style="margin-bottom: 14px;">
+          Just like this giant tree of pink hearts, my love for my Bachaa, Bubu & Wifey keeps blooming bigger every day.
+        </p>
+        <button class="btn-pill" id="treeNextBtn" style="opacity:0; pointer-events:none; transition: opacity 0.6s;" onclick="goToScreen('screenEnv')">
+          Open Your Envelope 💌
+        </button>
+      </div>
+    </section>
+
+    <!-- STEP 3: INTERACTIVE ENVELOPE -->
+    <section class="screen" id="screenEnv">
+      <span class="badge">💌 For My Second Mumma & Wifey</span>
+      <h2 class="script-title">A Letter Straight From My Heart</h2>
+      <p class="sub-text">Tap the heart seal to open your birthday envelope, my Ladoo 🥰</p>
+
+      <div class="envelope-wrap" id="envelope" onclick="openEnvelope()">
+        <div class="env-flap"></div>
+        <div class="wax-seal">❤️</div>
+        <div class="env-body">
+          <div class="calligraphy-accent" style="font-size:24px; color:var(--pink);">
+            Tap to open, Bubu 💌
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4: BLOW THE CANDLES -->
+    <section class="screen" id="screenCake">
+      <span class="badge">🕯️ Make Your 17th Wish</span>
+      <div class="cake-stage">
+        <h2 class="script-title">Blow Out Your Candles, Devi Ji 🎂</h2>
+        <p class="sub-text" style="margin-bottom: 8px;">Tap the cake to blow out the candles and make a wish!</p>
+
+        <div class="cake-box" onclick="blowCandles()">
+          <div class="candles">
+            <div class="candle"><div class="flame" id="f1"></div></div>
+            <div class="candle"><div class="flame" id="f2"></div></div>
+            <div class="candle"><div class="flame" id="f3"></div></div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-bottom"></div>
+        </div>
+
+        <div class="wish-msg" id="wishMsg">Waiting for your wish... ✨</div>
+      </div>
+
+      <button class="btn-pill" id="cakeNextBtn" style="display:none;" onclick="startLetters()">
+        Read My 18-Page Letter 💌
+      </button>
+    </section>
+
+    <!-- STEP 5: 18-PAGE LETTERS + VOICE NOTE + "LOVE ME NOT" LOOP -->
+    <section class="screen" id="screenLetters">
+      <div class="top-strip">
+        <span class="page-indicator" id="pageCount">Page 1 of 18</span>
+        <button class="bgm-toggle" id="bgmBtn" onclick="toggleBgm()">♪ Love Me Not: On</button>
+      </div>
+
+      <div class="letter-sheet">
+        <div>
+          <div class="letter-heading" id="letterHeading"></div>
+          <div class="letter-content" id="letterContent"></div>
+        </div>
+        <div class="letter-signature">– Your Boyyy❤️</div>
+      </div>
+
+      <!-- Reel-Style Voice Note Pill ("Hear Mantra say it") -->
+      <div class="voice-pill-card">
+        <div class="voice-top-label">Hear your boyy  say it</div>
+        <div class="voice-controls">
+          <button class="voice-btn" id="voiceBtn" onclick="toggleVoice()">▶</button>
+          <div class="wave-bars" id="waveBars"></div>
+          <span class="voice-timer" id="voiceTimer">0:00</span>
+        </div>
+      </div>
+
+      <div style="font-size: 22px;">🥰</div>
+
+      <div class="btn-row">
+        <button class="btn-ghost" id="backBtn" onclick="stepPage(-1)">← Back</button>
+        <button class="btn-pill" id="nextBtn" onclick="stepPage(1)">Next page →</button>
+      </div>
+
+      <div class="dots-bar" id="dotsBar"></div>
+    </section>
+
+    <!-- STEP 6: PRECIOUS VIDEOS & 4 PICS FINALE -->
+    <section class="screen" id="screenFinale">
+      <div class="finale-card">
+        <span class="badge">💖 My Favorite Person</span>
+        <h2 class="script-title">Always Lost My Heart When I See Your Pics & Videos ❤️</h2>
+        <p class="sub-text">
+          Every time I look at you, my Devi Ji, my Bachaa, my Second Mumma, my Wifey, my Bubu—I fall for you all over again. Happy 17th Birthday, my whole world! 🎂✨
+        </p>
+
+        <!-- ONLY 2 VIDEOS -->
+        <div class="video-stack">
+          <div class="media-frame">
+            <video controls playsinline src="vid1.mp4"></video>
+            <div class="media-cap">Always lost my heart seeing you smile — my Bachaa 💖</div>
+          </div>
+          <div class="media-frame">
+            <video controls playsinline src="vid2.mp4"></video>
+            <div class="media-cap">My precious Devi Ji & Wifey forever 👑✨</div>
+          </div>
+        </div>
+
+        <!-- ONLY 4 PICS -->
+        <div class="four-pics-grid">
+          <div class="polaroid-mini">
+            <img src="pic1.jpeg" alt="Devi Ji 1" />
+            <span>My Devi Ji 👑</span>
+          </div>
+          <div class="polaroid-mini">
+            <img src="pic9.jpeg" alt="Bachaa 2" />
+            <span>My Bachaa 🫂</span>
+          </div>
+          <div class="polaroid-mini">
+            <img src="pic15.jpeg" alt="Second Mumma 3" />
+            <span>Second Mumma ❤️</span>
+          </div>
+          <div class="polaroid-mini">
+            <img src="pic20.jpeg" alt="Wifey & Bubu 4" />
+            <span>My Wifey & Bubu 💍</span>
+          </div>
+        </div>
+
+        <button class="btn-pill" onclick="startLetters()">↺ Read All 18 Pages Again</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // =========================================================
+    // 🎵 SET YOUR EXACT "LOVE ME NOT" LOOP TIMESTAMPS HERE (IN SECONDS)
+    // =========================================================
+    const SONG_START = 45; // <-- Change to your exact start second
+    const SONG_END = 72;   // <-- Change to your exact end second
+
+    // =========================================================
+    // 📖 YOUR EXACT 18 PAGES
+    // =========================================================
+    const letters = [
+      {
+        title: "Happy 17th Birthday, Devi Ji 🎂✨",
+        text: "Today the whole world feels a little brighter because it is the day you were born. Happy 17th Birthday, my Devi Ji! Seventeen looks absolutely magical on you, and knowing that I get to celebrate this milestone with you makes me the luckiest guy alive. You deserve every bit of happiness, love, and magic today and always."
+      },
+      {
+        title: "The Angel Who Walked Into My Life 👼🤍",
+        text: "Sometimes I still pause and wonder how I got so lucky. Out of millions of people, you walked into my life like a literal angel—bringing peace to my chaos, warmth to my quiet days, and a smile to my face even when we are miles apart. You aren't just special to me, Devanshi; you are a blessing I thank God for every single day."
+      },
+      {
+        title: "Pure Diva Energy 👑💅",
+        text: "Let’s be honest—nobody carries grace, confidence, and charm the way you do. Whether you are dressed up in a traditional chaniya choli or keeping it effortless in a simple black tee, you radiate pure diva energy. You don't even have to try to stand out; your presence alone turns every ordinary moment into something unforgettable."
+      },
+      {
+        title: "Your Kind & Caring Heart 🌸💞",
+        text: "Beyond how stunning you look, what makes me fall for you over and over again is your heart. The way you care, the way you notice little things, and the warmth you bring into my life is unmatched. You have this rare, gentle soul that makes everyone around you feel valued—and being on the receiving end of your care feels like home, my Bubu."
+      },
+      {
+        title: "My \"Second Mumma\" 🫂❤️",
+        text: "You scold me when I am careless, remind me to take care of myself, and look out for me in ways nobody else does. Calling you my second mumma isn't just a cute nickname—it’s the truth. Your care feels safe, grounding, and unconditional, and I adore how fiercely and sweetly you look after me."
+      },
+      {
+        title: "Effortlessly Beautiful, Inside & Out ✨🌷",
+        text: "People talk about beauty like it’s just about looks, and yes—your eyes, your smile, and everything about you leave me speechless every single time. But your real beauty is in your honesty, your innocence, and the purity of your intentions. You are breathtaking in every possible way, bachaa."
+      },
+      {
+        title: "100% Loyal, Always & Forever 🔒💙",
+        text: "Let me put this in writing so you never have to doubt it for even a second: your boy is completely, unapologetically loyal to you. My eyes, my time, and my heart belong only to you, my Wifey. Nobody else even comes close, and nobody ever will. You don't ever have to compete for my attention because you already hold my entire world."
+      },
+      {
+        title: "Don’t Overthink, Bachaaaa 🛑💭",
+        text: "I know how fast that little mind of yours runs sometimes, creating worries out of thin air. Whenever overthinking hits you at night or during a busy day, come back to this page and breathe. You are safe with me. My feelings for you don't waver with distance, mood, or time. Stop overthinking, bachaa—I am right here, holding your hand through everything."
+      },
+      {
+        title: "Your 12th Boards & Upcoming Exams 📚✍️",
+        text: "I know your 12th-grade exams are coming up and the pressure can feel heavy. Right now, your biggest priority is giving your best to your studies and making yourself proud. You are smart, capable, and stronger than any exam stress—and I know you are going to crush every single paper."
+      },
+      {
+        title: "Zero Relationship Stress, I Promise 🕊️📖",
+        text: "During your exam season, I never want our relationship to feel like pressure or a distraction. If you need extra hours to study, if replies get delayed, or if you're tired from revision—take all the space you need without a single ounce of guilt. Zero stress, zero complaints. Your peace of mind comes first."
+      },
+      {
+        title: "Your Boy Is Patiently Waiting ⏳❤️",
+        text: "While you focus on your books, your syllabus, and your goals, remember this: your boy is right here, loyal and patiently waiting for you. Take all the time you need to finish your exams strong. When you walk out of that final exam hall, I’ll be right where you left me—cheering the loudest for you."
+      },
+      {
+        title: "My Favorite Ladoo 🍬🥰",
+        text: "No matter how grown-up you act, to me you will always be my sweet little ladoo. Your cute expressions, your voice, and the way you light up when you're happy are my absolute favorite things in this world. Whenever life feels serious, just thinking about you brings an instant smile to my face."
+      },
+      {
+        title: "Every Little Detail About You 🌟👀",
+        text: "I notice everything—the way you talk when you're excited, how your eyes shine, the little moods you have, and the effortless magic you carry. Nothing about you ever goes unnoticed by me. You are my favorite person to listen to, my favorite person to admire, and my favorite part of every single day."
+      },
+      {
+        title: "Through Distance & Busy Days 🌉💫",
+        text: "Even when schedules get packed and we can't talk as much as we want, nothing between us ever fades. Distance and busy routines only make me appreciate you more. Every message from you, every small update, makes my whole day worth it."
+      },
+      {
+        title: "18 Little Things for My Favorite Person 🎁💝",
+        text: "Just like these 18 pages, every small surprise I put together for you carries a piece of my heart. You deserve to be pampered, celebrated, and reminded every day of how deeply you are loved—not just on your birthday, but on every ordinary Tuesday too, my Bubu."
+      },
+      {
+        title: "Proud of Who You Are Becoming 🦋🌟",
+        text: "Watching you grow, work hard for your future, and handle everything with so much grace makes me endlessly proud. Keep dreaming big, keep shining bright, and never dim your light for anyone. You are destined for amazing things, Devanshi."
+      },
+      {
+        title: "My Promise to You 🤝💖",
+        text: "I promise to always respect you, protect your peace, stand by you when things get tough, and celebrate every small victory with you. Through exam stress, quiet days, crazy schedules, and every chapter ahead—you will always have me in your corner."
+      },
+      {
+        title: "Happy Birthday Once Again, My World 🌍🎂",
+        text: "Seventeen is just the beginning of so many beautiful memories waiting for us. Thank you for being my Devi Ji, my bachaa, my second mumma, my wifey, my bubu, my ladoo, and my whole heart. Happy 17th Birthday, my love—I am yours today, tomorrow, and always. ❤️✨"
+      }
+    ];
+
+    let idx = 0;
+    let loopActive = false;
+
+    const bgmSong = document.getElementById("bgmSong");
+    const voiceNote = document.getElementById("voiceNote");
+
+    function goToScreen(id) {
+      document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // STEP 1: Open 16 -> 17 Doorway
+    let doorOpened = false;
+    function openBirthdayDoor() {
+      if (doorOpened) return;
+      doorOpened = true;
+      document.getElementById("doorFrame").classList.add("open");
+      document.getElementById("doorBadge").textContent = "🎂 Chapter 17 Begins Today! 🎂";
+      document.getElementById("doorHeading").textContent = "Happy 17th Birthday, Devi Ji! 🎉";
+      document.getElementById("doorSub").textContent = "16 is officially behind you—welcome to 17, my love!";
+      setTimeout(() => {
+        document.getElementById("doorWishBox").style.display = "block";
+      }, 650);
+    }
+
+    // STEP 2: "I Love You" & BIG Lush Tree of Pink & Red Hearts
+    function startHeartTree() {
+      goToScreen("screenTree");
+      const canvas = document.getElementById("heartTreeCanvas");
+      const ctx = canvas.getContext("2d");
+      const W = canvas.width;
+      const H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+
+      const banner = document.getElementById("ilyBanner");
+      const nextBtn = document.getElementById("treeNextBtn");
+
+      function drawHeart(x, y, size, color, alpha = 1) {
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.translate(x, y);
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.bezierCurveTo(-size / 2, -size / 2, -size, size / 3, 0, size);
+        ctx.bezierCurveTo(size, size / 3, size / 2, -size / 2, 0, 0);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      let seedY = 24;
+      const groundY = 372;
+      const centerX = W / 2;
+
+      // Phase 1: Falling Heart Seed
+      function dropSeed() {
+        ctx.clearRect(0, 0, W, H);
+        drawHeart(centerX, seedY, 16, "#e84a7f");
+        seedY += 7;
+        if (seedY < groundY) {
+          requestAnimationFrame(dropSeed);
+        } else {
+          banner.classList.add("show");
+          growBigTree();
+        }
+      }
+
+      // Phase 2: Grow Strong Trunk & Branches + Huge Heart-Shaped Canopy of Hundreds of Hearts
+      function growBigTree() {
+        const branches = [];
+        const leaves = [];
+        const colors = ["#ff3b7f", "#ff6699", "#e02868", "#ff8cb3", "#ff1f6b", "#ffb3cc", "#d91e5b", "#ff528e"];
+
+        function buildTree(x, y, len, angle, depth, width) {
+          if (depth === 0) return;
+          const x2 = x + len * Math.sin(angle);
+          const y2 = y - len * Math.cos(angle);
+          branches.push({ x1: x, y1: y, x2, y2, width });
+          buildTree(x2, y2, len * 0.77, angle - 0.34, depth - 1, width * 0.74);
+          buildTree(x2, y2, len * 0.77, angle + 0.34, depth - 1, width * 0.74);
+        }
+
+        // Tall, wide trunk & 7 levels of spreading branches
+        buildTree(centerX, groundY, 78, 0, 7, 13);
+
+        // Generate 420 hearts arranged in a huge, lush heart-shaped tree crown!
+        const crownCenterY = 165;
+        const crownScale = 9.4;
+        for (let i = 0; i < 420; i++) {
+          const t = Math.random() * Math.PI * 2;
+          // Fill both outer heart contour and rich inner volume
+          const r = Math.pow(Math.random(), 0.42);
+          const hx = 16 * Math.pow(Math.sin(t), 3);
+          const hy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+
+          leaves.push({
+            x: centerX + hx * crownScale * r + (Math.random() - 0.5) * 10,
+            y: crownCenterY + hy * crownScale * r + (Math.random() - 0.5) * 10,
+            size: 8 + Math.random() * 11,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            delay: Math.random() * 55
+          });
+        }
+
+        let step = 0;
+        const maxBranchSteps = 32;
+        let leafTick = 0;
+
+        function animateTree() {
+          ctx.clearRect(0, 0, W, H);
+
+          // Ground line
+          ctx.strokeStyle = "#f2b0c8";
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.moveTo(75, groundY);
+          ctx.lineTo(W - 75, groundY);
+          ctx.stroke();
+
+          // Draw branches progressively
+          const progress = Math.min(step / maxBranchSteps, 1);
+          const count = Math.floor(branches.length * progress);
+          ctx.lineCap = "round";
+          ctx.strokeStyle = "#8a4258";
+
+          for (let i = 0; i < count; i++) {
+            const b = branches[i];
+            ctx.lineWidth = b.width;
+            ctx.beginPath();
+            ctx.moveTo(b.x1, b.y1);
+            ctx.lineTo(b.x2, b.y2);
+            ctx.stroke();
+          }
+
+          if (step < maxBranchSteps) {
+            step++;
+            requestAnimationFrame(animateTree);
+          } else {
+            leafTick++;
+            leaves.forEach(l => {
+              if (leafTick >= l.delay) {
+                const scale = Math.min((leafTick - l.delay) / 14, 1);
+                drawHeart(l.x, l.y, l.size * scale, l.color, 0.94);
+              }
+            });
+
+            if (leafTick < 75) {
+              requestAnimationFrame(animateTree);
+            } else {
+              nextBtn.style.opacity = "1";
+              nextBtn.style.pointerEvents = "auto";
+            }
+          }
+        }
+
+        animateTree();
+      }
+
+      dropSeed();
+    }
+
+    // STEP 3: Open Envelope
+    function openEnvelope() {
+      document.getElementById("envelope").classList.add("opened");
+      setTimeout(() => goToScreen("screenCake"), 650);
+    }
+
+    // STEP 4: Blow Candles
+    function blowCandles() {
+      ["f1", "f2", "f3"].forEach(id => document.getElementById(id).classList.add("out"));
+      document.getElementById("wishMsg").textContent = "Yay!! Happy 17th Birthday, my Devi Ji! 🎉💖";
+      document.getElementById("cakeNextBtn").style.display = "inline-block";
+    }
+
+    // STEP 5: Loop "Love Me Not" strictly between SONG_START and SONG_END
+    bgmSong.addEventListener("timeupdate", () => {
+      if (loopActive && bgmSong.currentTime >= SONG_END) {
+        bgmSong.currentTime = SONG_START;
+        bgmSong.play();
+      }
+    });
+
+    function startBgm() {
+      loopActive = true;
+      bgmSong.currentTime = SONG_START;
+      bgmSong.volume = 0.8;
+      bgmSong.play().catch(() => {});
+      document.getElementById("bgmBtn").textContent = "♪ Love Me Not: On";
+    }
+
+    function stopBgm() {
+      loopActive = false;
+      bgmSong.pause();
+    }
+
+    function toggleBgm() {
+      if (bgmSong.paused) {
+        if (bgmSong.currentTime < SONG_START || bgmSong.currentTime >= SONG_END) {
+          bgmSong.currentTime = SONG_START;
+        }
+        bgmSong.play();
+        document.getElementById("bgmBtn").textContent = "♪ Love Me Not: On";
+      } else {
+        bgmSong.pause();
+        document.getElementById("bgmBtn").textContent = "♪ Love Me Not: Off";
+      }
+    }
+
+    function startLetters() {
+      idx = 0;
+      renderLetter();
+      goToScreen("screenLetters");
+      startBgm();
+    }
+
+    function renderLetter() {
+      const item = letters[idx];
+      document.getElementById("pageCount").textContent = `Page ${idx + 1} of ${letters.length}`;
+      document.getElementById("letterHeading").textContent = item.title;
+      document.getElementById("letterContent").textContent = item.text;
+
+      document.getElementById("backBtn").style.display = idx === 0 ? "none" : "inline-block";
+      document.getElementById("nextBtn").textContent =
+        idx === letters.length - 1 ? "One last reason →" : "Next page →";
+
+      const dotsBar = document.getElementById("dotsBar");
+      dotsBar.innerHTML = "";
+      letters.forEach((_, i) => {
+        const d = document.createElement("span");
+        d.className = "dot" + (i === idx ? " active" : "");
+        dotsBar.appendChild(d);
+      });
+    }
+
+    function stepPage(dir) {
+      const next = idx + dir;
+      if (next >= 0 && next < letters.length) {
+        idx = next;
+        renderLetter();
+      } else if (next >= letters.length) {
+        stopBgm();
+        voiceNote.pause();
+        goToScreen("screenFinale");
+      }
+    }
+
+    // Voice Note Player ("Hear Mantra say it")
+    const waveBars = document.getElementById("waveBars");
+    for (let i = 0; i < 34; i++) {
+      const b = document.createElement("div");
+      b.className = "wave-bar";
+      b.style.animationDelay = `${(i % 8) * 0.08}s`;
+      waveBars.appendChild(b);
+    }
+
+    function toggleVoice() {
+      const btn = document.getElementById("voiceBtn");
+      if (voiceNote.paused) {
+        bgmSong.volume = 0.15;
+        voiceNote.play();
+        btn.textContent = "❚❚";
+        waveBars.classList.add("active");
+      } else {
+        voiceNote.pause();
+        bgmSong.volume = 0.8;
+        btn.textContent = "▶";
+        waveBars.classList.remove("active");
+      }
+    }
+
+    voiceNote.addEventListener("timeupdate", () => {
+      const m = Math.floor(voiceNote.currentTime / 60);
+      const s = Math.floor(voiceNote.currentTime % 60).toString().padStart(2, "0");
+      document.getElementById("voiceTimer").textContent = `${m}:${s}`;
+    });
+
+    voiceNote.addEventListener("ended", () => {
+      document.getElementById("voiceBtn").textContent = "▶";
+      waveBars.classList.remove("active");
+      bgmSong.volume = 0.8;
+    });
+
+    // Subtle floating hearts
+    const particles = document.getElementById("particles");
+    const icons = ["💖", "💕", "🌸", "✨"];
+    setInterval(() => {
+      const p = document.createElement("span");
+      p.className = "particle";
+      p.textContent = icons[Math.floor(Math.random() * icons.length)];
+      p.style.left = Math.random() * 100 + "vw";
+      p.style.animationDuration = 6 + Math.random() * 4 + "s";
+      particles.appendChild(p);
+      setTimeout(() => p.remove(), 10000);
+    }, 950);
+  </script>
+</body>
+</html>
